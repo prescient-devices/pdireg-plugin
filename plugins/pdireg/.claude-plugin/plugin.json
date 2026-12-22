@@ -1,0 +1,12 @@
+{
+  "name": "pdireg",
+  "version": "0.1.0",
+  "description": "Adds the pdireg MCP server (pdireg mcp) to Claude Code: check out a private Prescient Devices npm package, change it, test it and publish it, with your Prescient Devices login. Needs the pdireg client: see the README.",
+  "author": {
+    "name": "Prescient Devices",
+    "email": "corpit@prescientdevices.com"
+  },
+  "homepage": "https://pdireg.prescientdevices.us/docs/install",
+  "repository": "https://github.com/prescient-devices/pdireg-plugin",
+  "keywords": ["npm", "registry", "publish", "mcp"]
+}

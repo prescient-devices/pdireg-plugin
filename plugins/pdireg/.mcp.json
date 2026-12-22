@@ -1,0 +1,6 @@
+{
+  "pdireg": {
+    "command": "pdireg",
+    "args": ["mcp"]
+  }
+}

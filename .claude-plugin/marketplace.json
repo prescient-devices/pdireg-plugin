@@ -1,0 +1,15 @@
+{
+  "name": "pdireg",
+  "description": "Prescient Devices pdireg: publish changes to the private npm packages from Claude Code",
+  "owner": {
+    "name": "Prescient Devices",
+    "email": "corpit@prescientdevices.com"
+  },
+  "plugins": [
+    {
+      "name": "pdireg",
+      "source": "./plugins/pdireg",
+      "description": "Adds the pdireg MCP server (pdireg mcp) to Claude Code: check out a private Prescient Devices npm package, change it, test it and publish it, with your Prescient Devices login."
+    }
+  ]
+}
